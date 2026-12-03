@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Bash(uv *)",
+      "Bash(jupyter *)",
+      "Bash(git *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import json,re,sys; d=json.load(sys.stdin); p=d.get('tool_input',{}).get('file_path',''); pat=r'(uv\\.lock|Pipfile\\.lock|package-lock\\.json|poetry\\.lock)$'; (sys.exit(2) if re.search(pat,p) else sys.exit(0))\" || { echo 'Lockfiles are read-only. Use `uv add package`, `pip install`, or `poetry add` instead, then commit the updated lockfile.' >&2; exit 2; }"
+          }
+        ]
+      }
+    ]
+  },
+  "mcp": {
+    "servers": [
+      {
+        "name": "context7",
+        "command": "uvx",
+        "args": ["context7"]
+      }
+    ]
+  }
+}

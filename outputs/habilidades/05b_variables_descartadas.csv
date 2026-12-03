@@ -1,0 +1,10 @@
+﻿variable,contenido,motivo de descarte
+Q2,"Actividad principal (ocupado, cesante, jubilado, estudiante)",Sin ningún dato válido en el archivo (n = 0). Es la pérdida más relevante para el análisis laboral.
+Q40_1,Disposición a pagar por computador fijo,Sin datos válidos (n = 0).
+Q40_2,Disposición a pagar por laptop,Sin datos válidos (n = 0).
+Q40_3,Disposición a pagar por netbook,Sin datos válidos (n = 0).
+Q1,Parentesco con el jefe de hogar (módulo Q),"Solo 3 casos válidos. Se usa A9, que está completa."
+Q1_3_1,Duplicado de nivel educacional,Constante (un solo valor).
+Q1_4_1,Duplicado de ocupación,Constante (un solo valor).
+COMUNA_DEF,Comuna,90 categorías con muy pocos casos por celda. No admite cruces con control de error.
+Q38_1..Q38_6,Jerarquización de actividades delegadas,Sin enunciado matriz en las etiquetas y n entre 2 y 43. No interpretable sin el cuestionario.

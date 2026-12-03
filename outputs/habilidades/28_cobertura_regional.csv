@@ -1,0 +1,17 @@
+﻿region,n,n_base_q8,n_comunas,comuna_principal,pct_comuna_principal,n_rural
+Arica,120,109,1,Arica,100.0,10
+Tarapacá,150,148,2,Iquique,64.0,10
+Antofagasta,300,292,2,Antofagasta,70.0,20
+Atacama,150,145,2,Copiapó,73.33333333333333,20
+Coquimbo,320,308,3,Coquimbo,43.125,60
+Valparaíso,470,447,11,Valparaíso,30.21276595744681,107
+Metropolitana,550,506,33,Colina,7.2727272727272725,160
+Ohiggins,420,401,7,Rancagua,61.904761904761905,170
+Maule,430,417,5,Talca,69.76744186046511,180
+Ñuble,300,282,3,Chillán,86.66666666666667,110
+Biobío,470,434,9,Concepción,46.808510638297875,120
+Araucanía,430,420,5,Temuco,73.72093023255815,180
+Los Ríos,200,184,1,Valdivia,100.0,60
+Los Lagos,420,406,4,Osorno,68.80952380952381,170
+Aysen,120,118,1,Coyhaique,100.0,20
+Magallanes,150,141,1,Punta Arenas,100.0,10

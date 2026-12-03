@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(python3 -m json.tool /Users/tomas/github/eaui2026/graphify-out/.graphify_chunk_01.json)"
+    ]
+  }
+}

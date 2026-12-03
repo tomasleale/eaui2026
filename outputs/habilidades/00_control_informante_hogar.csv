@@ -1,0 +1,5 @@
+﻿variable,cramers_v,p,interpretacion
+acceso_internet_hogar,0.050844046741390515,0.0003241212676812276,despreciable
+tiene_computador,0.125040952829635,3.3185118470239107e-18,débil
+situacion_laboral_hogar,0.10980675017407891,1.0629993661510157e-13,débil
+hogar_con_menores,0.05829104964075466,3.7592408118858534e-05,despreciable

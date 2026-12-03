@@ -94,3 +94,15 @@ notebooks_backups/
 .venv/
 venv/
 env/
+
+# Respaldo completo (dic 2026): se suben config de Claude, informes, outputs y backups.
+# Estas reglas van al final para anular las exclusiones anteriores.
+!.claude/
+!.claude/**
+!outputs/
+!outputs/**
+!notebooks_backups/
+!notebooks_backups/**
+!*.docx
+~$*
+.DS_Store

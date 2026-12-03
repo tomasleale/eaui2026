@@ -1,0 +1,17 @@
+﻿variable,definicion,nivel
+hab_total,Índice sumativo de habilidades Q8_1..Q8_18 (0-18),Persona
+hab_basicas,Habilidades básicas declaradas (0-6),Persona
+hab_medias,Habilidades medias declaradas (0-8),Persona
+hab_avanzadas,Habilidades avanzadas declaradas (0-3),Persona
+hab_emergente,Uso declarado de IA generativa (0-1),Persona
+nivel_habilidades,Clasificación jerárquica: Sin habilidades / Básico / Intermedio / Avanzado,Persona
+idx_seguridad,Prácticas de seguridad Q32_1..Q32_6 (0-6). Excluye el NET Q32_7,Persona
+gse,GSE AIM-ESOMAR desde educación (A10) y ocupación (A11) del jefe de hogar,Hogar
+ingreso_pm,"Punto medio en pesos del tramo A12_1, armonizado entre las 10 tarjetas",Hogar
+ingreso_tramo_rel,Posición relativa (septil) dentro de la tarjeta de tramos aplicada,Hogar
+quintil_ingreso,"Quintil del punto medio, calculado sobre la distribución ponderada",Hogar
+n_lugares_uso,"Diversidad de lugares de uso el último día (Q11_1_*), proxy de autonomía",Persona
+sin_competencia_declarada,Declara en Q6_7 no saber usar computador,Persona
+adquisicion_formal,"Aprendió por vía formal (Q6_3, Q6_4, Q6_5)",Persona
+adquisicion_informal,"Aprendió por vía informal (Q6_11, Q6_2, Q6_111)",Persona
+situacion_laboral_hogar,Situación laboral predominante del hogar (A14_*),Hogar

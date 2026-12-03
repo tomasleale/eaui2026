@@ -1,0 +1,15 @@
+﻿,valor
+Base persona (n muestral),"5,000"
+Base persona (expandida),"13,810,761 personas"
+Base hogar (n muestral),"5,000"
+Base hogar (expandida),"5,651,637 hogares"
+Base batería Q8,"4,758"
+Media del índice de habilidades (0-18),"9.73 [9.47, 10.00]"
+KR-20 de la batería Q8,0.932
+Reproducibilidad de Guttman,0.854
+Sin habilidades digitales,2.3%
+Nivel avanzado,42.8%
+Usa IA generativa (Q8_18),40.6%
+Índice de seguridad (0-6),2.16
+Falsa seguridad (protegido sin práctica),33.8%
+Factor más estructurante,Hay computador en el hogar (V = 0.383)

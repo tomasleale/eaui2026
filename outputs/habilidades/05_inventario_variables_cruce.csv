@@ -1,0 +1,37 @@
+﻿variable,etiqueta,dominio,nivel,origen_spss,n_valido,pct_valido,n_categorias
+sexo,Sexo,Demográfica,Persona,Q1_2,5000,100.0,2
+tramo_edad,Tramo de edad,Demográfica,Persona,Q1_1,5000,100.0,5
+generacion,Generación,Demográfica,Persona,Q1_1,5000,100.0,5
+pueblo_originario,Pertenencia a pueblo originario,Demográfica,Persona,Q1_5_*,5000,100.0,2
+condicion_larga_duracion,Condición de larga duración,Demográfica,Persona,Q1_6_*,5000,100.0,2
+parentesco_jh,Parentesco con el jefe/a de hogar,Demográfica,Persona,A9,5000,100.0,12
+zona,Zona urbana / rural,Territorial,Hogar,ZONA,5000,100.0,2
+region,Región,Territorial,Hogar,COD_REGION,5000,100.0,16
+macrozona,Macrozona,Territorial,Hogar,COD_REGION,5000,100.0,4
+educ,Nivel educacional del respondente,Educación,Persona,Q1_3,5000,100.0,11
+educ_grupo,Nivel educacional agrupado,Educación,Persona,Q1_3,5000,100.0,3
+educ_jh,Nivel educacional del jefe/a de hogar,Educación,Hogar,A10,5000,100.0,11
+educ_jh_grupo,Educación del jefe/a agrupada,Educación,Hogar,A10,5000,100.0,3
+hogar_con_estudiantes,Hay estudiantes en el hogar,Educación,Hogar,A14_5,5000,100.0,2
+ocupacion_encuestado,Ocupación del respondente (ESOMAR),Ocupacional,Persona,Q1_4,5000,100.0,7
+ocupado,Tiene trabajo remunerado,Laboral,Persona,Q1_4,5000,100.0,2
+ocupacion_jh,Ocupación del jefe/a de hogar,Ocupacional,Hogar,A11,5000,100.0,6
+situacion_laboral_hogar,Situación laboral del hogar,Laboral,Hogar,A14_*,4955,99.1,3
+hogar_con_cesantes,Hay cesantes en el hogar,Laboral,Hogar,A14_3/A14_4,5000,100.0,2
+gse,Grupo socioeconómico (AIM-ESOMAR),Socioeconómica,Hogar,A10 × A11,5000,100.0,6
+gse_grupo,GSE agrupado,Socioeconómica,Hogar,A10 × A11,5000,100.0,4
+ingreso_tramo_rel,Tramo de ingreso (posición relativa),Socioeconómica,Hogar,A12_1,4218,84.36,7
+quintil_ingreso,Quintil de ingreso familiar,Socioeconómica,Hogar,A12_1,4218,84.36,5
+hogar_con_menores,Hay menores de edad en el hogar,Hogar,Hogar,filtro P7,5000,100.0,2
+acceso_internet_hogar,Acceso a internet en el hogar,Hogar,Hogar,P1,5000,100.0,2
+tiene_computador,Hay computador en el hogar,Hogar,Hogar,P2_1,4841,96.82,2
+uso_computador,Usó computador la última semana,Exposición,Persona,Q5,5000,100.0,2
+uso_smartphone,Usa smartphone habitualmente,Exposición,Persona,Q7,5000,100.0,2
+smartphone_propio,El smartphone es propio,Exposición,Persona,Q7_1,4734,94.68,2
+computador_uso,El computador es propio o compartido,Exposición,Persona,Q6_1,3720,74.4,3
+usuario_internet,Usuario de internet,Exposición,Persona,Q9,5000,100.0,2
+ultimo_uso_internet,Última vez que usó internet,Exposición,Persona,Q9,5000,100.0,7
+frecuencia_internet,Frecuencia de uso de internet,Exposición,Persona,Q10,4731,94.62,4
+tiempo_diario_internet,Tiempo diario de conexión,Exposición,Persona,Q11,4199,83.98,4
+percepcion_proteccion,Percepción de protección,Percepción,Persona,Q31,4500,90.0,4
+internet_facilita_trabajo,Internet facilita trabajo/estudio,Percepción,Persona,Q23,4731,94.62,2
